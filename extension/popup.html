@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>图片提示词反推</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div>
+          <h1>图片提示词反推</h1>
+          <p id="statusText">在网页图片上右键开始。</p>
+        </div>
+      </header>
+
+      <section id="state" class="state"></section>
+
+      <section class="result">
+        <div class="section-title">
+          <h2>通用版</h2>
+          <button id="copyGeneral" type="button">复制</button>
+        </div>
+        <textarea id="generalPrompt" readonly placeholder="生成后显示通用提示词"></textarea>
+      </section>
+
+      <section class="result">
+        <div class="section-title">
+          <h2>JSON 版</h2>
+          <button id="copyJson" type="button">复制</button>
+        </div>
+        <textarea id="jsonPrompt" readonly placeholder="生成后显示 JSON 提示词"></textarea>
+      </section>
+
+      <div class="actions">
+        <button id="copyAll" type="button">复制全部</button>
+      </div>
+
+      <section class="settings">
+        <label for="endpoint">服务端代理</label>
+        <div class="endpoint-row">
+          <input id="endpoint" type="url" spellcheck="false">
+          <button id="saveEndpoint" type="button">保存</button>
+        </div>
+        <p id="endpointMessage"></p>
+      </section>
+
+      <section class="history">
+        <div class="section-title">
+          <h2>历史记录</h2>
+          <button id="clearHistory" type="button">清空</button>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "图片提示词反推",
+  "description": "在网页图片上右键，反推出通用图片生成提示词和 JSON 结构化提示词。",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "图片提示词反推",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["contextMenus", "storage", "activeTab", "scripting"],
+  "host_permissions": ["https://api.example.com/*"]
+}

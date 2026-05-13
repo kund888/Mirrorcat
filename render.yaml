@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: mirrorcat
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "20"
+      - key: MAX_IMAGE_BYTES
+        value: "6291456"
+      - key: GEMINI_API_KEY
+        sync: false
